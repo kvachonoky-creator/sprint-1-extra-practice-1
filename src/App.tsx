@@ -1,4 +1,5 @@
 import './App.css';
+import { TaskList } from './TaskList';
 
 export const App = ()=> {
     const data1 = {
@@ -117,7 +118,8 @@ export const App = ()=> {
 
     return (
         <div className="App">
-            Здесь должны быть отрисованы данные
+            <TaskList data={data1}/>
+            <TaskList data={data2}/>
         </div>
     );
 }
